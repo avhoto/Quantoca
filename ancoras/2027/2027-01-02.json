@@ -1,0 +1,21 @@
+{
+ "conferido_no_banco_em": "2027-01-02T08:43:04.335Z",
+ "data_local": "2027-01-02",
+ "movimentos": {
+  "cabeca_hash": "f3593fe88b38d7ec4cd24da80da1f75a126b8bb1ee33652b2d583d95527bc3e9",
+  "cabeca_seq": 3189,
+  "integra": true,
+  "primeiro_quebrado": null,
+  "total": 3189
+ },
+ "rastro": {
+  "cabeca_hash": "5ba2d0918417bf266a1020120a00533a1c8ad97ed3a096e10e25bbad5753f8fb",
+  "cabeca_seq": 3548,
+  "integra": true,
+  "primeiro_quebrado": null,
+  "total": 3548
+ },
+ "registrado_em_utc": "2027-01-02T08:43:04Z",
+ "sha256_deste_registro": "d8a7d73eb4f3d301a2070a9fe178fa64837e1bb0e2fe1c762049b7e0b918eee7",
+ "sistema": "SIGAB/QUANTOCA — AvHoFlu Rio Tocantins (H-12)"
+}
